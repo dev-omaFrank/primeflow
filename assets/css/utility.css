@@ -1,0 +1,14 @@
+/* Utility */
+.sr-only {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0,0,0,0);
+  white-space: nowrap; border: 0;
+}
+.text-amber { color: var(--color-amber); }
+.text-center { text-align: center; }
+.mx-auto { margin-inline: auto; }
+.mt-6 { margin-top: 2rem; }
+.mb-6 { margin-bottom: 2rem; }
+.max-w-prose { max-width: 60ch; }
